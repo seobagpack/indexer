@@ -1,0 +1,6 @@
+{
+  "name": "SEO Bagpack Indexing",
+  "description": "Real-time Google search indexing dashboard powered by Zindexing.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
